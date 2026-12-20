@@ -1,0 +1,16 @@
+{
+  "name": "message-scam-checker-app",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@12.3.4",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "test": "node test.mjs",
+    "start": "node dev.mjs"
+  },
+  "dependencies": {
+    "ai": "^7.1.15",
+    "zod": "^4.6.7"
+  }
+}
